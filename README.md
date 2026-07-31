@@ -1,15 +1,22 @@
-Roman numerals are based on seven symbols and can be written using various combinations to represent Arabic numerals. For example:
+# Roman Numeral Converter
 
-M => 1000
-CM => 900
-D => 500
-CD => 400
-C => 100
-XC => 90
-L => 50
-XL => 40
-X => 10
-IX => 9
-V => 5
-IV => 4
-I => 1
+**Created by: [Hunafa Zaky](https://hunafazaky.github.io)**
+
+A simple Vite + TypeScript frontend that converts numbers into Roman numerals.
+
+## Tech stack
+
+- Vite
+- TypeScript
+- Tailwind CSS (via `@tailwindcss/vite`)
+
+## How it works
+
+The app mounts a converter interface inside `src/main.ts` and delegates the converter logic to `src/convert.ts`. When a user enters a number, the app validates the input and displays the Roman numeral equivalent for values between 1 and 3999.
+
+## Run locally
+
+```bash
+pnpm install
+pnpm dev
+```
