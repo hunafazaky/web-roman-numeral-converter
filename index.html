@@ -1,13 +1,49 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon-32x32.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hz | Roman Numeral Converter</title>
+    <title>Roman Numeral Converter</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles/tokens.css" />
+    <link rel="stylesheet" href="./styles/base.css" />
+    <link rel="stylesheet" href="./styles/main.css" />
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.ts"></script>
+    <main>
+      <h1 id="main-title">Roman Numeral Converter</h1>
+      <p class="subtitle">Enter a number between 1 and 3999 to convert it to Roman numerals.</p>
+
+      <article id="main-card">
+        <section>
+          <label for="number-input">Number</label>
+          <div class="input-group">
+            <input
+              id="number-input"
+              type="number"
+              min="1"
+              max="3999"
+              placeholder="Enter a number"
+            />
+            <button id="convert-button" type="button">Convert</button>
+          </div>
+          <p id="status-message" aria-live="polite"></p>
+        </section>
+
+        <section class="output-section">
+          <p class="output-label">Result</p>
+          <div id="output">-</div>
+        </section>
+      </article>
+    </main>
+
+    <script type="module" src="./scripts/main.js"></script>
   </body>
 </html>

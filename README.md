@@ -1,22 +1,20 @@
 # Roman Numeral Converter
 
-**Created by: [Hunafa Zaky](https://hunafazaky.github.io)**
+Converts a number (1-3999) into its Roman numeral form.
 
-A simple Vite + TypeScript frontend that converts numbers into Roman numerals.
+![Screenshot](./assets/roman-numeral-converter-web.png)
 
-## Tech stack
+**Live demo:** [hunafazaky.github.io/roman-numeral-converter](https://hunafazaky.github.io/roman-numeral-converter)
 
-- Vite
-- TypeScript
-- Tailwind CSS (via `@tailwindcss/vite`)
+## Features
 
-## How it works
+- Converts any integer from 1 to 3999 to Roman numerals
+- Validates input and shows a clear message for anything out of range
 
-The app mounts a converter interface inside `src/main.ts` and delegates the converter logic to `src/convert.ts`. When a user enters a number, the app validates the input and displays the Roman numeral equivalent for values between 1 and 3999.
+## Run Locally
 
-## Run locally
+Just open `index.html` in your browser — no install, no build step.
 
-```bash
-pnpm install
-pnpm dev
-```
+## License
+
+MIT
